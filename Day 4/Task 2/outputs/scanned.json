@@ -1,0 +1,19 @@
+{
+    "candidate_name": "John Doe",
+    "skills": [
+        "Programming",
+        "Data Analysis",
+        "Machine Learning"
+    ],
+    "years_of_experience": 5,
+    "education": [
+        "Bachelor of Science in Computer Science",
+        "Master of Business Administration"
+    ],
+    "strengths": [
+        "Problem-solving",
+        "Communication",
+        "Leadership"
+    ],
+    "gaps": []
+}

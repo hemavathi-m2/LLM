@@ -1,0 +1,4 @@
+Automated resume scoring may reproduce bias from historical hiring data.
+Candidates may be unfairly scored due to gaps, language, formatting or nontraditional career paths.
+Scores should not use protected characteristics or unrelated personal information.
+A human reviewer must check resume evidence, context, consistency and possible bias before making hiring decisions.

@@ -1,0 +1,19 @@
+{
+    "candidate_name": "Sam Wilson",
+    "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Bootstrap"
+    ],
+    "years_of_experience": 1,
+    "education": [
+        "BSc Information Technology"
+    ],
+    "strengths": [
+        "Frontend development",
+        "Responsive web design"
+    ],
+    "gaps": []
+}

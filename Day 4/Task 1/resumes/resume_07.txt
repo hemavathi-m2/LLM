@@ -1,0 +1,5 @@
+Morgan Taylor
+Backend Developer
+Skills: Python, FastAPI, SQL.
+Experience: Created REST APIs.
+Education: BSc Computer Science.

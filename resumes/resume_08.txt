@@ -1,0 +1,5 @@
+Avery Johnson
+AI Engineer
+Skills: Python, NLP, PyTorch.
+Experience: Worked on text classification.
+Education: MSc Data Science.

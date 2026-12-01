@@ -1,0 +1,5 @@
+Casey Brown
+Web Developer
+Skills: HTML, CSS, JavaScript, React.
+Experience: Created responsive websites.
+Education: BSc Computer Science.

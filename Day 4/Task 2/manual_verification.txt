@@ -1,0 +1,17 @@
+Task 2 – Manual Verification
+Prompt Version: v1
+
+Resume 1: Alex Morgan
+Errors: 1
+Observation: Strengths field missed the resume statement "Developed data analysis projects."
+
+Resume 2: Jamie Wilson
+Errors: 0
+Observation: Extracted information matches the resume.
+
+Resume 3: Taylor Smith
+Errors: 1
+Observation: Strengths field missed the resume statement "Built web applications."
+
+Total resumes manually checked: 3
+Total extraction errors: 2

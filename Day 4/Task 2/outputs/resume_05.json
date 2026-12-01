@@ -1,0 +1,19 @@
+{
+    "candidate_name": "Chris Johnson",
+    "skills": [
+        "Python",
+        "Flask",
+        "Django",
+        "SQL",
+        "Git"
+    ],
+    "years_of_experience": 2,
+    "education": [
+        "BSc Computer Science"
+    ],
+    "strengths": [
+        "API development",
+        "database integration"
+    ],
+    "gaps": []
+}

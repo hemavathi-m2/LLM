@@ -1,0 +1,17 @@
+Role: You are a customer support ticket classifier.
+Task: Classify the category and priority.
+Valid categories: Billing, Technical, Account.
+Valid priorities: High, Medium, Low.
+Return JSON only with keys category and priority.
+
+Examples:
+Ticket: I was charged twice.
+{"category":"Billing","priority":"High"}
+
+Ticket: The app crashes when opened.
+{"category":"Technical","priority":"High"}
+
+Ticket: I want to change my email.
+{"category":"Account","priority":"Medium"}
+
+Ticket: {ticket}

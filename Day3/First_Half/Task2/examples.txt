@@ -1,0 +1,20 @@
+
+Ticket: I was charged twice, but my order is still pending.
+Category: Payment
+Priority: High
+
+Ticket: I can access my account on the website, but not on the mobile app.
+Category: Account
+Priority: Medium
+
+Ticket: My package tracking has not changed for three days.
+Category: Delivery
+Priority: Medium
+
+Ticket: The app freezes whenever I try to open the payment page.
+Category: Technical
+Priority: High
+
+Ticket: I received my order, but I want to know whether I can get a refund.
+Category: Refund
+Priority: Low

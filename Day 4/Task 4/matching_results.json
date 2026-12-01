@@ -1,0 +1,370 @@
+{
+  "Python Developer": [
+    {
+      "candidate_name": "Chris Johnson",
+      "resume_file": "resume_05.json",
+      "score_run1": 80,
+      "score_run2": 80,
+      "average_score": 80.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "API development",
+        "Backend development",
+        "Git"
+      ],
+      "missing_skills": [
+        "Testing",
+        "Debugging"
+      ],
+      "reasoning": "Candidate has all required skills, including Python, SQL, and API development. They also have experience with Flask and Django, which are preferred skills. The candidate's strengths in API development and database integration are relevant to the job description. The only missing required skill is Testing, which is not evidenced in the resume.",
+      "rank": 1
+    },
+    {
+      "candidate_name": "Alex Morgan",
+      "resume_file": "resume_01.json",
+      "score_run1": 60,
+      "score_run2": 60,
+      "average_score": 60.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "API development",
+        "Backend development",
+        "Git",
+        "Flask",
+        "Django",
+        "Testing",
+        "Debugging"
+      ],
+      "reasoning": "Candidate has required skills 'Python' and 'SQL'. However, they lack experience in 'API development', 'Backend development', and 'Git'. They also miss preferred skills 'Flask', 'Django', 'Testing', and 'Debugging'.",
+      "rank": 2
+    },
+    {
+      "candidate_name": "Taylor Smith",
+      "resume_file": "resume_03.json",
+      "score_run1": 60,
+      "score_run2": 60,
+      "average_score": 60.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "API development",
+        "Backend development",
+        "Git",
+        "Flask",
+        "Django",
+        "Testing",
+        "Debugging"
+      ],
+      "reasoning": "Candidate has Python as a matched skill, which is required. However, no evidence of SQL, API development, Backend development, Git, Flask, Django, Testing, or Debugging skills. Required skills not evidenced in the resume.",
+      "rank": 3
+    },
+    {
+      "candidate_name": "Jordan Lee",
+      "resume_file": "resume_04.json",
+      "score_run1": 60,
+      "score_run2": 60,
+      "average_score": 60.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "Python",
+        "API development",
+        "Backend development"
+      ],
+      "missing_skills": [
+        "SQL",
+        "Git",
+        "Flask",
+        "Django",
+        "Testing",
+        "Debugging"
+      ],
+      "reasoning": "Candidate has required skills 'Python', 'API development', and 'Backend development'. However, they lack required skills 'SQL', 'Git', and 'Flask'. The candidate also lacks preferred skills 'Testing' and 'Debugging'. The candidate's education in MSc Artificial Intelligence is not directly relevant to the job description.",
+      "rank": 4
+    },
+    {
+      "candidate_name": "Morgan Lee",
+      "resume_file": "resume_06.json",
+      "score_run1": 60,
+      "score_run2": 60,
+      "average_score": 60.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "API development",
+        "Backend development",
+        "Git",
+        "Flask",
+        "Django",
+        "Testing",
+        "Debugging"
+      ],
+      "reasoning": "Candidate has required skills Python and SQL, but lacks experience in API development, Backend development, and Git. Preferred skills are not matched with any evidence in the resume.",
+      "rank": 5
+    },
+    {
+      "candidate_name": "John Doe",
+      "resume_file": "scanned.json",
+      "score_run1": 60,
+      "score_run2": 60,
+      "average_score": 60.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Backend development"
+      ],
+      "missing_skills": [
+        "API development",
+        "Git",
+        "Flask",
+        "Django",
+        "Testing",
+        "Debugging"
+      ],
+      "reasoning": "Candidate has Python and SQL skills, which are required. However, there is no evidence of API development, Git, Flask, Django, Testing, or Debugging skills. The candidate has 5 years of experience, which is relevant for backend development. The education section is not directly relevant, but the Bachelor of Science in Computer Science is a relevant degree for computer science skills.",
+      "rank": 6
+    },
+    {
+      "candidate_name": "Jamie Wilson",
+      "resume_file": "resume_02.json",
+      "score_run1": 40,
+      "score_run2": 40,
+      "average_score": 40.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "SQL"
+      ],
+      "missing_skills": [
+        "Python",
+        "API development",
+        "Backend development",
+        "Git",
+        "Flask",
+        "Django",
+        "Testing",
+        "Debugging"
+      ],
+      "reasoning": "The candidate has SQL as a matched skill, which is required. However, the candidate lacks experience and skills in Python, API development, Backend development, Git, Flask, Django, Testing, and Debugging, which are all required. The candidate's education and strengths do not provide evidence of relevant work in these areas.",
+      "rank": 7
+    },
+    {
+      "candidate_name": "Sam Wilson",
+      "resume_file": "resume_07.json",
+      "score_run1": 20,
+      "score_run2": 20,
+      "average_score": 20.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "SQL"
+      ],
+      "missing_skills": [
+        "Python",
+        "API development",
+        "Backend development",
+        "Git",
+        "Flask",
+        "Django",
+        "Testing",
+        "Debugging"
+      ],
+      "reasoning": "The candidate has no experience with Python, API development, or Backend development, which are required skills. Although they have experience with frontend development, it's not relevant to the job description. The candidate's education and strengths do not support the required skills.",
+      "rank": 8
+    }
+  ],
+  "Data Analyst": [
+    {
+      "candidate_name": "Morgan Lee",
+      "resume_file": "resume_06.json",
+      "score_run1": 80,
+      "score_run2": 80,
+      "average_score": 80.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "SQL",
+        "Excel",
+        "Data analysis",
+        "Data visualization",
+        "Reporting"
+      ],
+      "missing_skills": [
+        "Power BI",
+        "Statistics",
+        "Dashboard creation"
+      ],
+      "reasoning": "Candidate has 3 years of experience, MSc Statistics education, and relevant strengths in data visualization and reporting. Required skills are fully matched, while preferred skills are partially matched. Missing skills are Power BI, Statistics, and Dashboard creation, which are not evidenced in the resume.",
+      "rank": 1
+    },
+    {
+      "candidate_name": "Jamie Wilson",
+      "resume_file": "resume_02.json",
+      "score_run1": 70,
+      "score_run2": 70,
+      "average_score": 70.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Data analysis",
+        "Reporting"
+      ],
+      "missing_skills": [
+        "Data visualization",
+        "Python",
+        "Statistics",
+        "Dashboard creation"
+      ],
+      "reasoning": "The candidate has skills that match the required skills (SQL, Excel, Power BI) and has experience in analyzing business data and creating dashboards. However, they lack experience in data visualization, Python, statistics, and dashboard creation, which are preferred skills. The candidate's education in MSc Data Analytics also supports their skills. The gaps section is empty, indicating no gaps in employment history.",
+      "rank": 2
+    },
+    {
+      "candidate_name": "Alex Morgan",
+      "resume_file": "resume_01.json",
+      "score_run1": 60,
+      "score_run2": 60,
+      "average_score": 60.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "SQL",
+        "Python",
+        "Data analysis"
+      ],
+      "missing_skills": [
+        "Excel",
+        "Data visualization",
+        "Reporting",
+        "Power BI",
+        "Statistics",
+        "Dashboard creation"
+      ],
+      "reasoning": "Candidate has required skills SQL and Python. Although they have experience with Python, it's not explicitly stated as a relevant skill. They lack experience with Excel, Data visualization, Reporting, Power BI, Statistics, and Dashboard creation, which are required skills. They have education in Computer Science, but no direct experience with the required skills.",
+      "rank": 3
+    },
+    {
+      "candidate_name": "Jordan Lee",
+      "resume_file": "resume_04.json",
+      "score_run1": 60,
+      "score_run2": 60,
+      "average_score": 60.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "SQL",
+        "Excel",
+        "Data analysis",
+        "Data visualization",
+        "Reporting"
+      ],
+      "missing_skills": [
+        "Python",
+        "Power BI",
+        "Statistics",
+        "Dashboard creation"
+      ],
+      "reasoning": "Candidate has relevant skills in Python, but not in the required skills. Required skills like SQL, Excel, Data analysis, Data visualization, and Reporting are not evidenced in the resume. Missing preferred skills like Python, Power BI, Statistics, and Dashboard creation are not considered as they are not required.",
+      "rank": 4
+    },
+    {
+      "candidate_name": "Chris Johnson",
+      "resume_file": "resume_05.json",
+      "score_run1": 60,
+      "score_run2": 60,
+      "average_score": 60.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "SQL",
+        "Python",
+        "Data analysis",
+        "Reporting"
+      ],
+      "missing_skills": [
+        "Excel",
+        "Data visualization",
+        "Dashboard creation",
+        "Statistics"
+      ],
+      "reasoning": "Candidate has required skills SQL and Python, and relevant experience in API development and database integration. Although they have education in Computer Science, it is not directly related to the job description. They lack experience in data visualization, dashboard creation, and statistics, which are preferred skills. The candidate's skills in Excel and data analysis are not directly related to the job description.",
+      "rank": 5
+    },
+    {
+      "candidate_name": "John Doe",
+      "resume_file": "scanned.json",
+      "score_run1": 60,
+      "score_run2": 60,
+      "average_score": 60.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "Data Analysis",
+        "Data Analysis"
+      ],
+      "missing_skills": [
+        "SQL",
+        "Excel",
+        "Reporting",
+        "Python",
+        "Power BI",
+        "Statistics",
+        "Dashboard creation"
+      ],
+      "reasoning": "Candidate has relevant skills in Data Analysis, but lacks required skills in SQL, Excel, and Reporting. Preferred skills in Python, Power BI, and Statistics are not evidenced in the resume. Gaps in the resume do not provide evidence of experience in the required skills.",
+      "rank": 6
+    },
+    {
+      "candidate_name": "Taylor Smith",
+      "resume_file": "resume_03.json",
+      "score_run1": 40,
+      "score_run2": 40,
+      "average_score": 40.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "Data analysis",
+        "Reporting"
+      ],
+      "missing_skills": [
+        "SQL",
+        "Excel",
+        "Data visualization",
+        "Python",
+        "Power BI",
+        "Statistics",
+        "Dashboard creation"
+      ],
+      "reasoning": "Candidate has relevant skills in Python, but not in the required skills. The candidate has no experience or education in the required skills. The candidate has strengths and gaps sections, but no relevant work experience is mentioned.",
+      "rank": 7
+    },
+    {
+      "candidate_name": "Sam Wilson",
+      "resume_file": "resume_07.json",
+      "score_run1": 20,
+      "score_run2": 20,
+      "average_score": 20.0,
+      "score_difference": 0,
+      "matched_skills": [
+        "Data analysis"
+      ],
+      "missing_skills": [
+        "SQL",
+        "Excel",
+        "Data visualization",
+        "Reporting",
+        "Python",
+        "Power BI",
+        "Statistics",
+        "Dashboard creation"
+      ],
+      "reasoning": "The candidate has no relevant experience or education in data analysis, SQL, Excel, data visualization, reporting, Python, Power BI, statistics, or dashboard creation. The candidate's skills are mostly related to frontend development, which is not relevant to the job description.",
+      "rank": 8
+    }
+  ]
+}
